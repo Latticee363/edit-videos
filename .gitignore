@@ -1,0 +1,30 @@
+# Video y audio pesados: viven en Google Drive o local, nunca en git
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.avi
+*.wav
+*.m4a
+projects/*/raw/
+projects/*/output/
+examples/*/out/
+examples/*/ref.*
+
+# Excepción: audio liviano y con licencia en assets
+!assets/sfx/*.wav
+!assets/music/*.mp3
+
+# Proyectos de HyperFrames
+node_modules/
+.hyperframes/
+renders/
+
+# Secretos
+.env
+*.env
+
+# Sistema
+.DS_Store
+Thumbs.db
+__pycache__/
