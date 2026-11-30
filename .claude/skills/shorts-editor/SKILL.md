@@ -22,7 +22,7 @@ Lee `context/channel.md`, `context/editing-style.md`, `context/sfx-music.md`, `c
 1. **Idea:** ¿cuál es la promesa del video en una frase? ¿Por qué alguien lo compartiría?
 2. **Guion:** léelo como espectador. Marca dónde se cae la atención (frases largas, contexto antes del gancho, payoff tardío). Propón la versión ajustada en inglés natural.
 3. **Material:** revisa cada clip (`ffprobe` para duración y resolución; contact sheet de frames para ver contenido). Lista lo que falta para cubrir cada línea del guion.
-4. **Gancho:** usa la skill `hooks-library`. Propón 3 ganchos con el tipo de cada uno y recomienda uno.
+4. **Gancho:** usa la skill `hooks-library`. Propón 3 ganchos con el tipo de cada uno, pásalos por la auditoría de `principles.md` y recomienda uno.
 
 ## Paso 3: Plan de edición (se presenta y se espera aprobación)
 

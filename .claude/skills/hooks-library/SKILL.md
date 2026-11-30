@@ -27,4 +27,4 @@ Los patrones base de abajo son **hipótesis de partida**: se marcan como validad
 - Cuando el dueño comparta notas: resúmelas en `hooks.md` citando el archivo de `ideas/notas/` de donde salen.
 - Con métricas propias: marca el gancho como ✅ validado o ❌ descartado y escribe el dato.
 
-Archivos: `hooks.md` (ganchos), `structures.md` (estructuras de guion), `ctas-titles.md` (cierres y títulos).
+Archivos: `principles.md` (reglas R1–R8, principios psicológicos y **auditoría obligatoria del gancho**), `hooks.md` (tipos y ganchos literales), `structures.md` (estructuras de guion), `ctas-titles.md` (cierres y títulos).

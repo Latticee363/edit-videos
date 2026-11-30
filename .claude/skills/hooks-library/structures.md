@@ -16,7 +16,13 @@ Gancho con número → ítem 3 (bueno) → ítem 2 (mejor) → ítem 1 (el más 
 ## 3. Mito → Realidad
 Creencia común (0–3 s) → "but actually…" → evidencia visual → conclusión en una frase.
 
-## 4. Problema → Solución → CTA (línea de empresas, de OpenShorts)
+## 4. Ejemplo → Teoría → Ejemplo ✅ (H; A con su duelo de casos)
+Mostrar un caso real que haga sentir el problema (0–5 s) → explicar el principio en una frase (5–20 s) → segundo caso donde el espectador ya lo detecta solo (20–30 s).
+
+## 5. Historia P.A.S.T. ✅ (H)
+Lugar y momento concretos → acción en curso → palabras exactas → pensamiento sin filtro → giro. Para Shorts narrativos.
+
+## 6. Problema → Solución → CTA (línea de empresas, de OpenShorts)
 Referencia para la línea de marketing futura (Lokma). No se usa en el canal principal.
 
 ## Reglas transversales

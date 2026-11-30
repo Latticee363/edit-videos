@@ -44,3 +44,20 @@
 
 - Tamaño ~1,35× el de un video horizontal.
 - Una idea por pantalla.
+- Gancho textual de **menos de 7 palabras**, coherente con lo que se ve y se dice ✅ (A, K).
+- **Palabra clave resaltada** en un color de acento (amarillo en A, rojo o turquesa en H) ✅.
+
+## Técnicas tomadas de las referencias (aplicables a Shorts)
+
+Fuentes en `examples/`. **K** Kallaway · **H** Philipp Humm · **A** Andrea Estratega. Son videos largos: solo se toma lo que funciona en 9:16 y menos de 60 s.
+
+| Técnica | Cómo | Para qué | Fuente |
+|---|---|---|---|
+| Error vs. acierto | Lo incorrecto en blanco y negro con ✗ rojo; lo correcto a color con ✓ verde | Contraste A vs. B instantáneo, sin explicar | H, A |
+| Antes / después | Mismo encuadre: versión mala → corrección | Mostrar en vez de contar | K, A |
+| Mapa de progreso | Indicador fijo (1/3 → 2/3 → 3/3) en una esquina dentro de la zona segura | Que el espectador sepa que falta poco | K |
+| Pizarra con dibujos simples | Fondo claro, trazos que se dibujan solos, stickmans, flechas | Dinámico, claro y faceless | A |
+| SFX al entrar un texto | Pop o whoosh suave cada vez que aparece un elemento | Marcar el beat | K, A |
+| Música que se retira | Música presente en el gancho y más baja cuando entra la explicación | Que la voz mande | A |
+
+✅ El ritmo de 1–3 s por cambio en los primeros segundos coincide en las 3 referencias.
