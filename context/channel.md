@@ -15,6 +15,13 @@
 | Idioma del contenido | Inglés (audiencia angloparlante) |
 | Presupuesto | $0 (Claude Pro, Gemini Pro, IAs chinas con plan gratis) |
 
+## Dirección (palabras del dueño, 2026-11-30)
+
+- Contenido que **aporte valor y ayude**, no solo emoción vacía.
+- Guiarnos de videos de referencia, pero con **contenido propio**.
+- Aprovechar la temporada de fin de año y posicionarnos para 2027.
+- Monetización futura: un **suplemento comestible, un servicio o un curso**. No es prioridad inmediata: primero audiencia y confianza.
+
 ## Nicho
 
 **Pendiente — Fase 2.** Se decide con la skill `niche-research`.
